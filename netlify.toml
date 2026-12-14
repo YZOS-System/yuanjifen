@@ -1,0 +1,14 @@
+﻿[build]
+  publish = "."
+
+[[redirects]]
+  from = "/gh-api/*"
+  to = "https://api.github.com/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/gh-raw/*"
+  to = "https://gist.githubusercontent.com/:splat"
+  status = 200
+  force = true
